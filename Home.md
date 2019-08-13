@@ -1,4 +1,4 @@
-# Welcome to the BetterRecipes wiki!
+# Welcome to the Better Recipes wiki!
 ## Table Of Contents
 ### Recipes
 - Slabs To Blocks
