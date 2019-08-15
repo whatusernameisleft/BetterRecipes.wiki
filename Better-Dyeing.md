@@ -1,11 +1,12 @@
 # Better Dyeing
 ### 1 Base Item + 1 Dye --> 1 Dyed Item
 
-## Glass
+## Recipes
+### Glass
 
-## Glass Pane
+### Glass Pane
 
-## Terracotta
+### Terracotta
 
 ## Dyes
 - INK_SAC
@@ -47,3 +48,4 @@ BETTER_DYEING:
     GLASS_PANE: "STAINED_GLASS_PANE"
     TERRACOTTA: "TERRACOTTA"
 ```
+The dyes and the results are paired based on their position in their lists. In this case, `INK_SAC` has the same position in the list as `BLACK_`, so the material that is crafted with `INK_SAC` will be the black colour of that material.
