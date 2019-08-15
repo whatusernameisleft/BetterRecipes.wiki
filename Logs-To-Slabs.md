@@ -1,9 +1,9 @@
 # Logs To Slabs
-## 3 Logs --> 24 Slabs
-### Recipes
+### 3 Logs --> 24 Slabs
+## Recipes
 ![logs_to_slabs_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Logs%20To%20Slabs/logs_to_slabs.gif)
 
-### Logs
+## Logs
 - ACACIA_LOG --> ACACIA_SLAB
 - BIRCH_LOG --> BIRCH_SLAB
 - DARK_OAK_LOG --> DARK_OAK_SLAB
@@ -11,7 +11,7 @@
 - OAK_LOG --> OAK_SLAB
 - SPRUCE_LOG --> SPRUCE_SLAB
 
-### Configuration in recipes.yml
+## Configuration in recipes.yml
 ```yaml
 LOGS_TO_SLABS:
   ENABLE: true
