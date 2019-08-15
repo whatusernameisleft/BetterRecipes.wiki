@@ -2,8 +2,8 @@
 ### [Wiki Home](https://github.com/whatusernameisleft/BetterRecipes/wiki#welcome-to-the-better-recipes-wiki)
 # Index
 ## Preset Recipes
-- [Slabs To Block](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block)
-- [Slabs To Block (Special)]()
+- [Slabs To Block](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block#slabs-to-block)
+- [Slabs To Block (Special)](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block-(Special)#slabs-to-block-special)
 - [Better Dyeing]()
   - [Glass]()
   - [Glass Pane]()
