@@ -1,0 +1,42 @@
+# Slabs To Block
+## 2 Slabs --> Block
+### Recipes
+![slabs_to_block_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Slabs%20To%20Block/slabs_to_block.gif)
+
+### Slabs
+- COBBLESTONE_SLAB --> COBBLESTONE
+- ACACIA_SLAB --> ACACIA_PLANKS
+- BIRCH_SLAB --> BIRCH_PLANKS
+- DARK_OAK_SLAB --> DARK_OAK_PLANKS
+- JUNGLE_SLAB --> JUNGLE_PLANKS
+- OAK_SLAB --> OAK_PLANKS
+- SPRUCE_SLAB --> SPRUCE_PLANKS
+- STONE_SLAB --> STONE
+- BRICK_SLAB --> BRICKS
+- NETHER_BRICK_SLAB --> NETHER_BRICKS
+- PRISMARINE_SLAB --> PRISMARINE
+- PRISMARINE_BRICK_SLAB --> PRISMARINE_BRICKS
+- DARK_PRISMARINE_SLAB --> DARK_PRISMARINE
+
+### Configuration in recipes.yml
+```yaml
+SLABS_TO_BLOCK:
+  ENABLE: true
+  RECIPE:
+    RESULTS: ["COBBLESTONE", "ACACIA_PLANKS", "BIRCH_PLANKS",
+              "DARK_OAK_PLANKS", "JUNGLE_PLANKS", "OAK_PLANKS",
+              "SPRUCE_PLANKS", "STONE", "BRICKS",
+              "NETHER_BRICKS", "PRISMARINE", "PRISMARINE_BRICKS",
+              "DARK_PRISMARINE"]
+    AMOUNT: 1
+    TOP: "s"
+    MID: "s"
+    CHARACTERS:
+      s: "SLABS"
+  MATERIALS:
+    SLABS: ["COBBLESTONE_SLAB", "ACACIA_SLAB", "BIRCH_SLAB",
+            "DARK_OAK_SLAB", "JUNGLE_SLAB", "OAK_SLAB",
+            "SPRUCE_SLAB", "STONE_SLAB", "BRICK_SLAB",
+            "NETHER_BRICK_SLAB", "PRISMARINE_SLAB", "PRISMARINE_BRICK_SLAB",
+            "DARK_PRISMARINE_SLAB"]
+```
