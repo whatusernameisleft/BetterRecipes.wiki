@@ -26,4 +26,4 @@ SLABS_TO_BLOCK_SPECIAL:
     SLABS: ["SANDSTONE_SLAB", "STONE_BRICK_SLAB", "QUARTZ_SLAB",
             "RED_SANDSTONE_SLAB", "PURPUR_SLAB"]
 ```
-The materials and results are paired based on their position in the list. In this case, `SANDSTONE_SLAB` has the same position in the list as `SANDSTONE`, so `SANDSTONE_SLAB` will be crafted into `SANDSTONE`.
+The materials and results are paired based on their position in their lists. In this case, `SANDSTONE_SLAB` has the same position in the list as `SANDSTONE`, so `SANDSTONE_SLAB` will be crafted into `SANDSTONE`.
