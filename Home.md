@@ -1,6 +1,6 @@
 # Welcome to the Better Recipes wiki!
 ## Table Of Contents
-### Recipes
+### Preset Recipes
 - Slabs To Blocks
 - Slabs To Blocks (Special)
 - Better Dyeing
