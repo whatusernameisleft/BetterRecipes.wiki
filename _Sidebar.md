@@ -1,5 +1,5 @@
-### [GitHub Home](https://github.com/whatusernameisleft/BetterRecipes)
-### [Wiki Home](https://github.com/whatusernameisleft/BetterRecipes/wiki)
+### [GitHub Home](https://github.com/whatusernameisleft/BetterRecipes#better-recipes-web-guide)
+### [Wiki Home](https://github.com/whatusernameisleft/BetterRecipes/wiki#welcome-to-the-better-recipes-wiki)
 # Index
 ## Preset Recipes
 - [Slabs To Block](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block)
@@ -18,7 +18,7 @@
   - [Terracotta]()
   - [Wool]()
 - [Logs to Slabs]()
-- [Better Series]()
+- [Better Series](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Series#better-series)
   - [Better Beacon]()
   - [Better Book]()
   - [Better Bowl]()
