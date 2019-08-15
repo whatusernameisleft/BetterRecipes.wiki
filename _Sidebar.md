@@ -17,7 +17,7 @@
   - [Glass Pane]()
   - [Terracotta]()
   - [Wool]()
-- [Logs to Slabs]()
+- [Logs to Slabs](https://github.com/whatusernameisleft/BetterRecipes/wiki/Logs-To-Slabs#logs-to-slabs)
 - [Better Series](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Series#better-series)
   - [Better Beacon]()
   - [Better Book]()
