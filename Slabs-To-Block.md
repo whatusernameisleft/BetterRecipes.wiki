@@ -40,3 +40,4 @@ SLABS_TO_BLOCK:
             "NETHER_BRICK_SLAB", "PRISMARINE_SLAB", "PRISMARINE_BRICK_SLAB",
             "DARK_PRISMARINE_SLAB"]
 ```
+The material and result are paired based on their position in the list. In this case, `COBBLESTONE_SLAB` has the same position in the list as `COBBLESTONE`, so `COBBLESTONE_SLAB` will be crafted into `COBBLESTONE`.
