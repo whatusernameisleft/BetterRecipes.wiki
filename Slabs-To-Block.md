@@ -1,7 +1,8 @@
 # Slabs To Block
-## 2 Slabs --> Block
+## 2 Slabs --> 1 Block
 ### Recipes
 ![slabs_to_block_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Slabs%20To%20Block/slabs_to_block.gif)
+This is for slabs that don't have a recipe with this configuration. For slabs that already have a recipe with this configuration, head to [Slabs To Block (Special)](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block-(Special)#slabs-to-block-special).
 
 ### Slabs
 - COBBLESTONE_SLAB --> COBBLESTONE
