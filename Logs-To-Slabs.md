@@ -26,4 +26,4 @@ LOGS_TO_SLABS:
     LOGS: ["ACACIA_LOG", "BIRCH_LOG", "DARK_OAK_LOG",
            "JUNGLE_LOG", "OAK_LOG", "SPRUCE_LOG"]
 ```
-The materials and results are paired based on their position in the list. In this case, `ACACIA_LOG` has the same position in the list as `ACACIA_SLAB`, so `ACACIA_LOG` will be crafted into `ACACIA_SLAB`.
+The materials and results are paired based on their position in their lists. In this case, `ACACIA_LOG` has the same position in the list as `ACACIA_SLAB`, so `ACACIA_LOG` will be crafted into `ACACIA_SLAB`.
