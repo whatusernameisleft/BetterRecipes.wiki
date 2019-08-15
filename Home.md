@@ -3,7 +3,7 @@
 ### Preset Recipes
 - [Slabs To Block](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block#slabs-to-block)
 - [Slabs To Block (Special)](https://github.com/whatusernameisleft/BetterRecipes/wiki/Slabs-To-Block-(Special)#slabs-to-block-special)
-- [Better Dyeing]()
+- [Better Dyeing](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Dyeing#better-dyeing)
 - [Dye Clearing]()
 - [Re-Dyeing]()
 - [Logs to Slabs](https://github.com/whatusernameisleft/BetterRecipes/wiki/Logs-To-Slabs#logs-to-slabs)
