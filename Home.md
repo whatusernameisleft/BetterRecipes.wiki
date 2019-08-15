@@ -7,7 +7,7 @@
 - [Dye Clearing]()
 - [Re-Dyeing]()
 - [Logs to Slabs]()
-- [Better Series]()
+- [Better Series](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Series#better-series)
 ### Custom Recipes
 - [Shaped Non-Mirrored Recipes]()
 - [Shaped Mirrored Recipes]()
