@@ -23,7 +23,7 @@
   - [Better Book]()
   - [Better Bowl]()
   - [Better Bucket]()
-  - [Better Chest]()
+  - [Better Chest](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Chest#better-chest)
   - [Better Dispenser]()
   - [Better Dropper]()
   - [Better Flint]()
