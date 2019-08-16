@@ -30,7 +30,9 @@
   - [Better Hopper](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Hopper#better-hopper)
   - [Better Repeater](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Repeater#better-repeater2)
   - [Better Stick](https://github.com/whatusernameisleft/BetterRecipes/wiki/Better-Sticks#better-sticks)
-## Custom Recipes
-- [Shaped Non-Mirrored Recipes]()
-- [Shaped Mirrored Recipes]()
-- [Shapeless Recipes]()
+## [Configurating recipes.yml](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#recipesyml-configuration)
+  - [General](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#general)
+## [Custom Recipes](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#custom-recipes)
+- [Shaped Non-Mirrored Recipes](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#creating-shaped-non-mirrored-recipes)
+- [Shaped Mirrored Recipes](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#creating-shaped-mirrored-recipes)
+- [Shapeless Recipes](https://github.com/whatusernameisleft/BetterRecipes/wiki/recipes.yml-Configuration#creating-shapeless-recipes)
