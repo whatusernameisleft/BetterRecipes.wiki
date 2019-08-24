@@ -3,11 +3,11 @@
 
 ## Recipes
 ### Glass
-
+![dye_clearing_glass_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Dye%20Clearing/dye_clearing_glass.gif)
 ### Glass Pane
-
+![dye_clearing_glass_pane_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Dye%20Clearing/dye_clearing_glass_pane.gif)
 ### Terracotta
-
+![dye_clearing_terracotta_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Dye%20Clearing/dye_clearing_terracotta.gif)
 ## Colours
 - BLACK_
 - WHITE_
