@@ -3,11 +3,11 @@
 
 ## Recipes
 ### Glass
-
+![better_dyeing_glass_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Better%20Dyeing/better_dyeing_glass.gif)
 ### Glass Pane
-
+![better_dyeing_glass_pane_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Better%20Dyeing/better_dyeing_glass_pane.gif)
 ### Terracotta
-
+![better_dyeing_terracotta_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Better%20Dyeing/better_dyeing_terracotta.gif)
 ## Dyes
 - INK_SAC
 - BONE_MEAL
