@@ -3,13 +3,13 @@
 
 ## Recipes
 ### Glass
-
+![re-dyeing_glass_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Re-Dyeing/re-dyeing_glass.gif)
 ### Glass Pane
-
+![re-dyeing_glass_pane_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Re-Dyeing/re-dyeing_glass_pane.gif)
 ### Terracotta
-
+![re-dyeing_terracotta_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Re-Dyeing/re-dyeing_terracotta.gif)
 ### Wool
-
+![re-dyeing_wool_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Re-Dyeing/re-dyeing_wool.gif)
 ## Colours
 - BLACK_
 - WHITE_
