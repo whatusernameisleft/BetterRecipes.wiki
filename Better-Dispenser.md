@@ -6,7 +6,7 @@
 
 ## Configurations in recipes.yml
 ```yaml
-BETTER_DISPENSER_RIGHT:
+BETTER_DISPENSER:
     ENABLE: true
     RECIPE:
       RESULT: "DISPENSER"
@@ -14,23 +14,6 @@ BETTER_DISPENSER_RIGHT:
       TOP: "st "
       MID: "sdt"
       BOT: "st "
-      CHARACTERS:
-        s: "STRING"
-        t: "STICK"
-        d: "DROPPER"
-    MATERIALS:
-      STRING: ["STRING"]
-      STICK: ["STICK"]
-      DROPPER: ["DROPPER"]
-
-BETTER_DISPENSER_LEFT:
-    ENABLE: true
-    RECIPE:
-      RESULT: "DISPENSER"
-      AMOUNT: 1
-      TOP: " ts"
-      MID: "tds"
-      BOT: " ts"
       CHARACTERS:
         s: "STRING"
         t: "STICK"
