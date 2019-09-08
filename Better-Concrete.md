@@ -1,0 +1,52 @@
+# Better Concrete
+### 8 Concrete Powder + 1 Water Bucket --> 8 Concrete
+*Water Bucket is not used
+
+## Recipes
+![better_concrete_recipes](https://raw.githubusercontent.com/whatusernameisleft/BetterRecipes/master/assets/Better%20Series/Better%20Concrete/better_concrete.gif)
+
+## Concrete Powder
+- BLACK_CONCRETE_POWDER
+- WHITE_CONCRETE_POWDER
+- RED_CONCRETE_POWDER
+- GREEN_CONCRETE_POWDER
+- BROWN_CONCRETE_POWDER
+- BLUE_CONCRETE_POWDER
+- PURPLE_CONCRETE_POWDER
+- CYAN_CONCRETE_POWDER
+- LIGHT_GRAY_CONCRETE_POWDER
+- GRAY_CONCRETE_POWDER
+- PINK_CONCRETE_POWDER
+- LIME_CONCRETE_POWDER
+- YELLOW_CONCRETE_POWDER
+- LIGHT_BLUE_CONCRETE_POWDER
+- MAGENTA_CONCRETE_POWDER
+- ORANGE_CONCRETE_POWDER
+
+## Configuration in recipes.yml
+```yaml
+BETTER_CONCRETE:
+    ENABLE: true
+    RECIPE:
+      RESULTS: ["BLACK_CONCRETE", "WHITE_CONCRETE", "RED_CONCRETE",
+                "GREEN_CONCRETE", "BROWN_CONCRETE", "BLUE_CONCRETE",
+                "PURPLE_CONCRETE", "CYAN_CONCRETE", "LIGHT_GRAY_CONCRETE",
+                "GRAY_CONCRETE", "PINK_CONCRETE", "LIME_CONCRETE",
+                "YELLOW_CONCRETE", "LIGHT_BLUE_CONCRETE", "MAGENTA_CONCRETE",
+                "ORANGE_CONCRETE"]
+      AMOUNT: 8
+      TOP: "ccc"
+      MID: "cwc"
+      BOT: "ccc"
+      CHARACTERS:
+        c: "ABSOLUTE_CONCRETE_POWDER"
+        w: "WATER_BUCKET"
+    MATERIALS:
+      ABSOLUTE_CONCRETE_POWDER: ["BLACK_CONCRETE_POWDER", "WHITE_CONCRETE_POWDER", "RED_CONCRETE_POWDER",
+                                 "GREEN_CONCRETE_POWDER", "BROWN_CONCRETE_POWDER", "BLUE_CONCRETE_POWDER",
+                                 "PURPLE_CONCRETE_POWDER", "CYAN_CONCRETE_POWDER", "LIGHT_GRAY_CONCRETE_POWDER",
+                                 "GRAY_CONCRETE_POWDER", "PINK_CONCRETE_POWDER", "LIME_CONCRETE_POWDER",
+                                 "YELLOW_CONCRETE_POWDER", "LIGHT_BLUE_CONCRETE_POWDER", "MAGENTA_CONCRETE_POWDER",
+                                 "ORANGE_CONCRETE_POWDER"]
+      WATER_BUCKET: ["WATER_BUCKET"]
+```
