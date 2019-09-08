@@ -2,21 +2,22 @@
 ## General
 ```yaml
 ENABLE : enables the recipe, replace with false to disable
-RESULT/RESULTS : result item/items*
+RESULT/RESULTS : result item/items
 AMOUNT : result item amount
 TOP, MID, BOT : top row of crafting table, middle row of crafting table, bottom row of crafting table
-CHARACTERS : left side for the character used in the recipe, right side for the name of the type of materials ***The characters cannot repeat***
-MATERIALS : left side for the name of the type of materials, right side for the list of materials for the character
-*The material and results are categorised based on their position in the list, for a specific material to be crafted into a specific item they have to be in the same position in the list
-*Multiple results are currently only available for preset recipes, multiple results for custom recipes will be added in the future.
+CHARACTERS : left side for the character used in the recipe, right side for the name of the category of materials. add ABSOLUTE_ to the front of the type name to make it position locked
+ ***The characters cannot repeat***
+MATERIALS : left side for the name of the category of materials, right side for the list of materials for the character. add ABSOLUTE_ to the front of the type name to make it position locked
+*The materials and results are categorised based on their position in the list, for a specific material to be crafted into a specific item they have to be in the same position in the list
 
-Crafting Grid : 
-  TOP: "mlm"      3 characters for the 3 columns in the crafting grid
-  MID: "mlm"      space for empty slot in crafting grid
-  BOT: " m "      ***ONLY use A-Z, a-z, 0-9 for recipe names***
-                  ***The recipe grids MUST always be rectangular***     ✓ TOP: "ll"    ✕ TOP: "ll"
-CHARACTERS:                                                               MID: "l "       MID: "l"
-  m: "METAL"
+RESULTS only works with at least one ABSOLUTE_ material category
+RESULT works with and without ABSOLUTE_ material categories
+
+Crafting Grid : TOP: "mlm"      3 characters for the 3 columns in the crafting grid
+                MID: "mlm"      space for empty slot in crafting grid
+                BOT: " m "      ***ONLY use A-Z, a-z, 0-9 for recipe names***
+CHARACTERS:                     ***The recipe grids MUST always be rectangular***  ✓ TOP: "ll"    ✕ TOP: "ll"
+  m: "METAL"                                                                         MID: "l "       MID: "l"
   l: "LOGS"
 ```
 
